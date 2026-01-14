@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html" class="logo-link">
+      <span class="logo-icon">🍔</span>
+      <h1>Online Food Order</h1>
+    </a>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="theme-toggle">
+    <button id="lightModeBtn" onclick="setTheme('light')">☀️ Light</button>
+    <button id="darkModeBtn" onclick="setTheme('dark')">🌙 Dark</button>
+  </div>
+</header>
+
+<div class="contact">
+  <p><strong>Restaurant Name:</strong> Tasty Bites</p>
+  <p><strong>Phone:</strong> +94 77 123 4567</p>
+  <p><strong>Email:</strong> tastybites@gmail.com</p>
+  <p><strong>Address:</strong> Colombo, Sri Lanka</p>
+
+  <h3>Send Message</h3>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required><br>
+    <input type="email" id="email" placeholder="Your Email" required><br>
+    <textarea id="message" placeholder="Your Message" required></textarea><br>
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+<footer>
+  <p>© 2026 Online Food Order System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

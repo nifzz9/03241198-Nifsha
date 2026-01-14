@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tasty Bites</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <span class="logo-icon">🍔</span>
+    <h1>Tasty Bites</h1>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="theme-toggle">
+    <button id="lightModeBtn" onclick="setTheme('light')">☀️ Light</button>
+    <button id="darkModeBtn" onclick="setTheme('dark')">🌙 Dark</button>
+  </div>
+</header>
+
+<section class="hero" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'); background-size: cover; background-position: center;">
+  <h2>Delicious Food Delivered To You</h2>
+  <p>Order your favorite food online easily</p>
+  <a href="menu.html" class="btn">Order Now</a>
+</section>
+
+<section class="offers">
+  <h2>🎉 Special Offers</h2>
+  <div class="offers-container">
+    <div class="offer-card friday-offer">
+      <h3>Friday Special</h3>
+      <p>🍔 Buy 2 Burgers, Get 1 Free!</p>
+      <p class="offer-price">Valid only on Fridays</p>
+      <span class="discount-badge">50% OFF</span>
+    </div>
+    <div class="offer-card holiday-offer">
+      <h3>Holiday Special</h3>
+      <p>🎄 Family Meal Deal - 4 Persons</p>
+      <p class="offer-price">Rs. 2500 (Save Rs. 500)</p>
+      <span class="discount-badge">20% OFF</span>
+    </div>
+    <div class="offer-card weekend-offer">
+      <h3>Weekend Deal</h3>
+      <p>🍕 Large Pizza + Drink</p>
+      <p class="offer-price">Rs. 1800 (Regular Rs. 2200)</p>
+      <span class="discount-badge">18% OFF</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact-details">
+  <h2>📞 Get In Touch</h2>
+  <div class="contact-info">
+    <div class="contact-item">
+      <span class="contact-icon">🏪</span>
+      <div class="contact-text">
+        <h3>Restaurant</h3>
+        <p>Tasty Bites</p>
+      </div>
+    </div>
+    <div class="contact-item">
+      <span class="contact-icon">📱</span>
+      <div class="contact-text">
+        <h3>Phone</h3>
+        <p>+94 77 123 4567</p>
+      </div>
+    </div>
+    <div class="contact-item">
+      <span class="contact-icon">✉️</span>
+      <div class="contact-text">
+        <h3>Email</h3>
+        <p>tastybites@gmail.com</p>
+      </div>
+    </div>
+    <div class="contact-item">
+      <span class="contact-icon">📍</span>
+      <div class="contact-text">
+        <h3>Address</h3>
+        <p>Colombo, Sri Lanka</p>
+      </div>
+    </div>
+  </div>
+  <div class="contact-cta">
+    <a href="contact.html" class="btn">Send us a Message</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Online Food Order System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

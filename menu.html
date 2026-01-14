@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍔</text></svg>">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html" class="logo-link">
+      <span class="logo-icon">🍔</span>
+      <h1>Online Food Order</h1>
+    </a>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="theme-toggle">
+    <button id="lightModeBtn" onclick="setTheme('light')">☀️ Light</button>
+    <button id="darkModeBtn" onclick="setTheme('dark')">🌙 Dark</button>
+  </div>
+</header>
+
+<div class="menu">
+
+  <div class="food-card food-card-1 available">
+    <img src="images/j9.jpeg" alt="Burger">
+    <div class="availability-status available">✓ Available</div>
+    <h3>Chicken Burger</h3>
+    <p>Rs. 450</p>
+    <button onclick="addToCart('Chicken Burger',450)">Add to Cart</button>
+  </div>
+
+  <div class="food-card food-card-2 available">
+    <img src="images/j4.jpeg" alt="shawarma">
+    <div class="availability-status available">✓ Available</div>
+    <h3>shawarma</h3>
+    <p>Rs. 350</p>
+    <button onclick="addToCart('shawarma',350)">Add to Cart</button>
+  </div>
+
+
+  <div class="food-card food-card-3 unavailable">
+    <img src="images/j2.jpg" alt="cheese burgar" style="filter: grayscale(50%); opacity: 0.7;">
+    <div class="availability-status unavailable">✗ Out of Stock</div>
+    <h3>cheese burger</h3>
+    <p>Rs. 400</p>
+    <button disabled style="background: #ccc; cursor: not-allowed;">Out of Stock</button>
+  </div>
+
+  
+  <div class="food-card food-card-4 available">
+    <img src="images/j8.jpeg" alt="Biryani">
+    <div class="availability-status available">✓ Available</div>
+    <h3>Chicken Biryani</h3>
+    <p>Rs. 900</p>
+    <button onclick="addToCart('Chicken Biryani',900)">Add to Cart</button>
+  </div>
+
+  <div class="food-card">
+    <img src="images/cheese-pizza.webp" alt="Pizza">
+    <h3>Cheese Pizza</h3>
+    <p>Rs. 1200</p>
+    <button onclick="addToCart('Cheese Pizza',1200)">Add to Cart</button>
+  </div>
+
+  <div class="food-card food-card-5 unavailable">
+    <img src="images/j5.jpeg" alt="ice milo" style="filter: grayscale(50%); opacity: 0.7;">
+    <div class="availability-status unavailable">✗ Out of Stock</div>
+    <h3>ice milo</h3>
+    <p>Rs. 350</p>
+    <button disabled style="background: #ccc; cursor: not-allowed;">Out of Stock</button>
+  </div>
+
+  <div class="food-card food-card-6 available">
+    <img src="images/j6.webp" alt="chocolate shake">
+    <div class="availability-status available">✓ Available</div>
+    <h3>chocolate shake</h3>
+    <p>Rs. 400</p>
+    <button onclick="addToCart('chocolate shake',400)">Add to Cart</button>
+  </div>
+
+  <div class="food-card food-card-7 available">
+    <img src="images/j7.jpeg" alt="falooda">
+    <div class="availability-status available">✓ Available</div>
+    <h3>falooda</h3>
+    <p>Rs. 400</p>
+    <button onclick="addToCart('falooda',400)">Add to Cart</button>
+  </div>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
